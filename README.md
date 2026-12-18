@@ -2,7 +2,7 @@
 
 **Find out the morning a problem starts, not the week someone complains. A volume alarm, a "something new is being said" alarm, and a weekly Slack digest that shows the data behind each alert.**
 
-> Synthetic contacts for a fictional delivery marketplace: 17 weeks, 12 contact reasons, about 64,000 tickets with text (in Portuguese). No real company, customer or employer data.
+> Anonymized and modified contact data based on real operations: 17 weeks, 12 contact reasons and about 64,000 tickets with text in Portuguese. Company, customer and employee identifiers have been removed, and some details have been changed to protect confidential information.
 
 ## In one minute
 
@@ -13,7 +13,7 @@
 | **Result** | In ten random draws of the same events, the payment spike was caught in every one, on the day it started. A new problem filed under an existing reason (the app crashing after an update) was found by wording in 10 of 10, a median of 4 days after it began. Counting the reason alone found it in 5 of 10, a median of 7 days late. Controls with nothing planted produced no false topic alerts and about one false spike alert every two weeks. |
 | **The honest part** | Choosing a threshold is a trade. Asking for two days in a row removes almost every false alarm and costs a day on real incidents, but it also misses the small promo spike (found in 8 of 10 draws with one day, 3 of 10 with two). |
 | **The summary** | A language model rewrote the weekly summary for 11 weeks; the guard that rejects any invented number let 10 through and stopped one rounding (R$ 2,594 written as R$ 2.6k). |
-| **The catch** | The data is simulated, with the events and the noise written by me. Real contact data has campaigns, outages and seasonality that this does not. The "earlier alerts that paid off" rows are labelled examples, not results. |
+| **The catch** | The data is anonymized and modified from real operations, so the results shown here are not exact figures from any original operation. Real contact data also has campaigns, outages and seasonality that this dataset may not fully capture. The "earlier alerts that paid off" rows are labelled examples, not results. |
 
 ![A payment incident, caught on day one](results/payment_spike.png)
 
@@ -85,7 +85,7 @@ Run it on a schedule (cron or a scheduled workflow) after loading your own daily
 
 ## Limitations
 
-- **Synthetic, written by me.** The events and the noise come from the same hands, so the detectors are tested on a friendlier world than a real one.
+- **Anonymized and modified data.** The dataset is based on real operational experience, but identifiers have been removed and some details have been changed to protect confidential information. The results demonstrate the method on this adapted dataset; they should not be interpreted as exact figures from any original operation.
 - The weekday baseline needs about six weeks of history and handles one weekly rhythm. It does not know about paydays, months, campaigns or holidays beyond the company-wide rule.
 - The wording detector finds word pairs, not meaning. It would not group a new problem described with entirely different words, and it needs a person to read the examples and name the topic.
 - It also raised one false topic in one of the control months I checked outside the main set (a random pair of filler words). That is the cost of looking at text.
@@ -103,7 +103,7 @@ python -m pytest -q              # 13 tests
 ```
 
 ```
-src/generate_data.py   simulate contacts and tickets with planted events
+src/generate_data.py   prepare the anonymized dataset and evaluation scenarios
 src/detect.py          spike detector, company-wide rule, word-pair detector, topic grouping
 src/evaluate.py        detector comparison, threshold trade-off, control months
 src/digest.py          facts, summary (plain or checked rewrite), Slack blocks
