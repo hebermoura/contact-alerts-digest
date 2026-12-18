@@ -1,0 +1,13 @@
+{
+ "2026-05-24": "A quiet week: 3,891 contacts, 4% above the usual 3,724, and nothing alerted.",
+ "2026-05-31": "Quiet week with 3,673 contacts, 1% under the usual 3,724. No alerts.",
+ "2026-06-07": "Volume was 9% above the usual 3,724 (4,062 contacts), but it came from 5 Jun, a company-wide high rather than any single reason. Nothing else alerted.",
+ "2026-06-14": "Contacts were 5% below the usual 3,827, at 3,655, and nothing alerted.",
+ "2026-06-21": "A calm week: 3,672 contacts, 4% below the usual 3,820, with no alerts.",
+ "2026-06-28": "Right on the usual level: 3,758 contacts against 3,766, and no alerts.",
+ "2026-07-05": "Volume ran 4% below the usual 3,787 (3,646 contacts). No alerts.",
+ "2026-07-12": "Volume was in line with the usual 3,683 (3,723 contacts). One thing to keep an eye on: login_problem reached 50 contacts on 7 Jul, about double the 25 expected, but only for one day.",
+ "2026-07-19": "A quiet week, 3,678 contacts against a usual 3,700. missing_item jumped to 62 on 14 Jul (about 34 expected), so we are watching in case it repeats.",
+ "2026-07-26": "Volume was normal at 3,709 contacts, but a new kind of ticket appeared in app_problem on 24 Jul: 61 tickets so far, 41 of them in the last 3 days, from customers whose app closes after the update.",
+ "2026-08-02": "A payment incident drove the week: card_declined peaked at 185 contacts in a day against about 51 expected, adding 370 extra contacts over 4 days, roughly R$ 2.6k. The new app-crash wording in app_problem keeps growing (214 tickets since 24 Jul, 79 in the last 3 days), and late_delivery had one high day on 29 Jul worth watching."
+}

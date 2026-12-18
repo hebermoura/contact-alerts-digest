@@ -1,0 +1,82 @@
+{
+  "text": "Contact digest 27 Jul to 2 Aug",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "Contact digest: 27 Jul to 2 Aug"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "Week 27 Jul to 2 Aug: 4,325 contacts, 17% above the usual 3,689. card_declined spiked from 29 Jul: peak 185 contacts in a day against about 51 expected, 370 extra contacts over 4 days in a row, roughly R$ 2,594. New wording in app_problem since 24 Jul: 214 tickets so far, 79 in the last 3 days. Watching, one day only so far: late_delivery on 29 Jul (104 against about 61)."
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": ":rotating_light: *Spike: `card_declined`*"
+      },
+      "fields": [
+        {
+          "type": "mrkdwn",
+          "text": "*Peak*\n185 (expected about 51)"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Extra contacts*\n370 over 4 days"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*Cost of the extra contacts*\nR$ 2,594"
+        },
+        {
+          "type": "mrkdwn",
+          "text": "*After the first alert*\n326 contacts"
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": ":new: *New wording in `app_problem`* since 24 Jul: 214 tickets, 79 in the last 3 days\n> oi o app fecha sozinho depois da atualizacao noite urgente pizza hoje\n> versao nova do app trava na abertura lanche cobranca restaurante hamburguer"
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": ":eyes: Watching, one day only so far: `late_delivery` on 29 Jul"
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*Earlier alerts that paid off* _(example rows)_\n• 2026-05-18: Spike in \"pagamento recusado\" for one issuer's cards → Banner on checkout and a message to affected customers (about 400 contacts avoided, estimate)\n• 2026-06-09: New wording about a coupon that \"da erro no carrinho\" → Fixed the coupon rule before the weekend peak (about 250 contacts avoided, estimate)"
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "Summary: template. Data: simulated contacts."
+        }
+      ]
+    }
+  ]
+}

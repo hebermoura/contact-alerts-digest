@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+tabulate
+pytest
+# optional, only for the LLM rewrite of the summary
+# anthropic
